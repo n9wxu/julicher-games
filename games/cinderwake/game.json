@@ -9,8 +9,8 @@
   "contact": "github:N9RGK",
   "license": "All rights reserved",
   "play": {
-    "url": "https://raw.githubusercontent.com/n9wxu/julicher-games/63d9ba441a249b6d3f1bf033840d93f6e253450b/games/cinderwake/cinderwake-web-0.5.0.zip",
-    "size": 198419,
-    "sha256": "d80b280e50929bc235366eee9c5fbbfda783fe835d7bc5077204875f3f8b5cea"
+    "url": "https://raw.githubusercontent.com/n9wxu/julicher-games/464a81b40b859aaedb25cf76f2cb8d67c612eec3/games/cinderwake/cinderwake-web-0.6.0.zip",
+    "size": 212156,
+    "sha256": "188a0121c459e63edee544b773fb17de4d20ad55aac67b57d1c8e68366ea3f10"
   }
 }
