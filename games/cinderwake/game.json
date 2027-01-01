@@ -1,0 +1,16 @@
+{
+  "id": "cinderwake",
+  "name": "Cinderwake",
+  "blurb": "Playtest. 1871: nobody has an airship yet, and a coal company is hunting the people who have the gas. Captain a steam sloop in real time through five short missions among islands and sandbanks. Fire broadsides, board prizes, guard slower friends, and refit between battles. A prequel to Steam Pirates.",
+  "image": "cinderwake.jpg",
+  "authors": [
+    "Dan Julicher"
+  ],
+  "contact": "github:N9RGK",
+  "license": "All rights reserved",
+  "play": {
+    "url": "https://raw.githubusercontent.com/n9wxu/julicher-games/1bb2a46cbc25df361bc58ebf1a6679464fb7daee/games/cinderwake/cinderwake-web-0.2.0.zip",
+    "size": 135540,
+    "sha256": "a92c9c2924ab307e1935fbbef9134a2a92d184d685f3bf427f72a6892e61fbdf"
+  }
+}
